@@ -1,0 +1,21 @@
+{
+    "dt": 0.025,
+    "len_episode": 80,
+    "n_samples": 20000,
+    "name": "train",
+    "noise_std": 0.01,
+    "outdir": "./",
+    "range_G": [
+        5.0,
+        15.0
+    ],
+    "range_init": [
+        -1.57,
+        1.57
+    ],
+    "range_m_ratio": [
+        0.5,
+        1.5
+    ],
+    "seed": 1234
+}
